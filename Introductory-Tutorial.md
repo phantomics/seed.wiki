@@ -1,4 +1,6 @@
-Once you load the Web interface, you will be greeted by a banner declaring "portal.demo1" and a list of systems. Once you're tired of watching the introductory animation, you can click on one of the systems to open it. The basis of every Seed instance is a portal, which constitutes an interface to a number of software systems. The portal "demo1" is linked to two systems, demoSheet and demoDrawing.
+This is a tutorial to help you get started using Seed. It's written for use with the demo that comes with Seed, so the best time to read this is right after you've installed Seed and have it up and running.
+
+Once you open the Seed Web interface, you will be greeted by a banner declaring "portal.demo1" and a list of systems. Once you're tired of watching the introductory animation, you can click on one of the systems to open it. The basis of every Seed instance is a portal, which constitutes an interface to a number of software systems. The portal "demo1" is linked to two systems, demoSheet and demoDrawing.
 
 ### Basic movement
 
