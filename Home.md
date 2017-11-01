@@ -1,5 +1,3 @@
-# Home
-
 Seed is an interactive software environment. Built on the Common Lisp language, Seed makes it possible to create domain-specific interfaces and workflows for any task.
 
 ## Getting Started
