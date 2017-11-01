@@ -43,3 +43,9 @@ Press F+right again and a blank atom will be added to the form. With the cursor 
 The new atom is now a string, "a1". Press F+down again to create another new atom in the form. With the cursor on this empty atom, press F+D, which will change the atom's type to a number and open the atom for editing. Enter whatever number you wish and press enter.
 
 You have now created a new form that specifies the value of a spreadsheet cell. Let's save the program and see the result. Press Shift+S or click on the Save button at the bottom of the code display to see the result of your changes. The number you entered should appear at the top left cell in the spreadsheet.
+
+### Undo history
+
+Many Seed portals allow you to undo changes you make, as in other editing tools. The portal.demo1 portal has an undo history, and you can undo your changes by pressing W+left. After making changes to the system, try pressing W+left a few times to undo multiple steps, then press W+right a few times to redo those steps.
+
+If you press W+up, you will undo 5 steps of history. Pressing W+down will redo 5 steps of history.
