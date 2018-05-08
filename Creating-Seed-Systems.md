@@ -4,12 +4,12 @@ In this section, we'll delve into .seed files, which serve as the foundation for
 
 This is the basic format of the .seed file:
 
-`
+```
 (sprout :demo :system (:description "This is the system package's title."
                                     :author "Somebody" :license "MIT") 
 	:package ((:use :common-lisp)(:export))
         :branches nil)
-`
+```
 
 Each .seed file contains an invocation of the (sprout) macro. The first argument is the name of the system, :demo in this case, followed by a list of parameters. The :system parameter defines the ASDF package that this system expressed. The contents of this system are used (along with some other sources of information) to populate the .asd file in the system's home directory, thus providing for the system to be packaged, built and run via ASDF.
 
