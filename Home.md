@@ -7,3 +7,5 @@ Seed is an interactive software environment. Built on the Common Lisp language, 
 ## Documentation
 
 * [Introductory Tutorial](https://github.com/phantomics/seed/wiki/Introductory-Tutorial)
+
+* [Creating Seed Systems](https://github.com/phantomics/seed/wiki/Creating-Seed-Systems)
